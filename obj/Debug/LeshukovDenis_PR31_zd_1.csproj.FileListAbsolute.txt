@@ -1,0 +1,7 @@
+C:\Users\305-4\Documents\LeshukovDenis_PR31_zd_1\obj\Debug\LeshukovDenis_PR31_zd_1.csproj.AssemblyReference.cache
+C:\Users\305-4\Documents\LeshukovDenis_PR31_zd_1\obj\Debug\LeshukovDenis_PR31_zd_1.csproj.CoreCompileInputs.cache
+C:\Users\305-4\Documents\LeshukovDenis_PR31_zd_1\bin\Debug\LeshukovDenis_PR31_zd_1.exe.config
+C:\Users\305-4\Documents\LeshukovDenis_PR31_zd_1\bin\Debug\LeshukovDenis_PR31_zd_1.exe
+C:\Users\305-4\Documents\LeshukovDenis_PR31_zd_1\bin\Debug\LeshukovDenis_PR31_zd_1.pdb
+C:\Users\305-4\Documents\LeshukovDenis_PR31_zd_1\obj\Debug\LeshukovDenis_PR31_zd_1.exe
+C:\Users\305-4\Documents\LeshukovDenis_PR31_zd_1\obj\Debug\LeshukovDenis_PR31_zd_1.pdb
